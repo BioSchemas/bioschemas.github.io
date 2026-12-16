@@ -1,0 +1,16 @@
+{%- comment -%}
+  Renders one schema.org hierarchy path, e.g. Thing > Sample > BioSample.
+  Parameters:
+    path        - list of type names, from the root down to the direct parent
+    append_name - (optional) type name to add at the end of the path
+{%- endcomment -%}
+{%- assign bsc_types = "BioChemEntity,BioChemStructure,BioSample,ChemicalSubstance,ComputationalWorkflow,DataRecord,DNA,Enzyme,FormalParameter,Gene,LabProtocol,MolecularEntity,Phenotype,Protein,RNA,Sample,SequenceAnnotation,SequenceMatchingModel,SequenceRange,Study,Taxon,TaxonName" | split: "," -%}
+{%- for branch_name in include.path -%}
+  {%- if bsc_types contains branch_name -%}
+    <a href="{{ branch_name | relative_url }}">{{ branch_name }}</a>
+  {%- else -%}
+    <a href="http://schema.org/{{ branch_name }}">{{ branch_name }}</a>
+  {%- endif -%}
+  {%- unless forloop.last %} &gt; {% endunless -%}
+{%- endfor -%}
+{%- if include.append_name %} &gt; <a href="{{ include.append_name | relative_url }}">{{ include.append_name }}</a>{%- endif -%}

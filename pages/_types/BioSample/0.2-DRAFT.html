@@ -14,17 +14,16 @@ dateModified: 2026-04-10
 description: "A biological material entity that is representative of a whole. <br/> Comments: Typically samples are intended to be representative of the whole or aspects thereof. Examples of samples include biomedical samples (blood, urine) and plant specimens held at herbaria."
 hierarchy:
 - Thing
-- BioChemEntity
-hierarchy:
-- Thing
 - Sample
-- BioSample
+additional_hierarchies:
+- - Thing
+  - BioChemEntity
 gh_tasks: https://github.com/Bioschemas/specifications/labels/type%3A%20Sample
 group: samples
 name: BioSample
-parent_type: BioChemEntity
+parent_type: Sample
 spec_type: Type
-status: release # Revert to 'revision' when working on the next version
+status: revision
 version: '0.2-DRAFT'
 ---
 
@@ -76,7 +75,7 @@ version: '0.2-DRAFT'
     <tr id="anatomicalStructure">
        <th style="color: #0B794B;">anatomicalStructure</th>
       <td>
-         <a href="https://schema.org/AnatomicalStructure">AnatomicalStructure</a>or<br/>
+         <a href="https://schema.org/AnatomicalStructure">AnatomicalStructure</a> or<br/>
          <a href="https://schema.org/DefinedTerm">DefinedTerm</a><br/>
          <a href="https://schema.org/URL">URL</a> <br/>
        </td>
@@ -110,7 +109,7 @@ version: '0.2-DRAFT'
          <a href="https://schema.org/Text">Text</a><br/>  
          <a href="https://schema.org/QuantitativeValue">QuantitativeValue</a><br/>
          <a href="https://schema.org/DefinedTerm">DefinedTerm</a><br/>
-		<a href="https://bioschemas.org/types/Phenotype/0.3-DRAFT-2020_06_07">bioschemastypesdrafts:Phenotype</a><br/>
+		<a href="https://bioschemas.org/types/Phenotype/0.3-DRAFT-2020_06_07">Phenotype</a><br/>
        </td>
        <td>
        The relevant defining characteristic(s) expressed by the biological source of a typical sample, usually physical.</td>
@@ -192,7 +191,7 @@ version: '0.2-DRAFT'
 	<!-- Sample -->
     <tr class="new_props_sdo">
         <td colspan="3">
-           Properties from <a style="color: #0B794B;" href="https://bioschemas.org/types/Sample/0.3-DRAFT.html">Sample 0.3-DRAFT </a> (pending schema.org integration).
+           Properties from <a style="color: #0B794B;" href="https://bioschemas.org/types/Sample/0.3-DRAFT">Sample 0.3-DRAFT</a> (pending schema.org integration).
         </td>
      </tr>
     <tr id="additionalProperty">
@@ -209,7 +208,9 @@ version: '0.2-DRAFT'
     <tr>
        <th style="color: #0B794B;">alternateIdentifier</th>
        <td>
-         <a href="https://schema.org/Text">Text</a>
+         <a href="https://schema.org/Text">Text</a> or<br/>
+         <a href="https://schema.org/URL">URL</a> or<br/>
+         <a href="https://schema.org/PropertyValue">PropertyValue</a>
        </td>
        <td>
             An additional identifier for the same instance of the resource.
@@ -219,7 +220,9 @@ version: '0.2-DRAFT'
      <tr>
        <th><a href="https://schema.org/keywords">keywords</a></th>
        <td>
-         <a href="http://schema.org/Text">Text</a>
+         <a href="https://schema.org/Text">Text</a> or<br/>
+         <a href="https://schema.org/DefinedTerm">DefinedTerm</a> or<br/>
+         <a href="https://schema.org/URL">URL</a>
        </td>
        <td>
          Terms that capture the main topics e.g. cancer, plant biology.
@@ -350,7 +353,8 @@ version: '0.2-DRAFT'
        <th><a href="https://schema.org/instrument">instrument</a></th>
        <td>
          <a href="https://schema.org/Text">Text</a> or<br/>
-         <a href="https://schema.org/URL">URL</a>
+         <a href="https://schema.org/URL">URL</a> or<br/>
+         <a href="https://schema.org/DefinedTerm">DefinedTerm</a>
        </td>
        <td>
          Description of instruments and devices used in collecting, processing, and analyzing samples.
@@ -372,7 +376,9 @@ version: '0.2-DRAFT'
     <tr>
        <th style="color: #0B794B;">environmentalSystem</th>
        <td>
-         <a href="https://schema.org/Text">Text</a>
+         <a href="https://schema.org/Text">Text</a> or<br/>
+         <a href="https://schema.org/URL">URL</a> or<br/>
+         <a href="https://schema.org/DefinedTerm">DefinedTerm</a>
         </td>
        <td>
          A category or description of the habitat that describes elements of an ecosystem where the sample was collected. Where possible use controlled vocabularies such as ENVO.
@@ -418,7 +424,7 @@ version: '0.2-DRAFT'
          <a href="https://schema.org/Text">Text</a>
        </td>
        <td>
-         Specify the composition and state of the sample. This can be used to indicate its phsyical state (gas, liquid, solid), degradation status (deteriorated, partially degraded) or passage number. 
+         Specify the composition and state of the sample. This can be used to indicate its physical state (gas, liquid, solid), degradation status (deteriorated, partially degraded) or passage number. 
        </td>
      </tr>
 
@@ -426,7 +432,8 @@ version: '0.2-DRAFT'
        <th><a href="https://schema.org/sampleType">sampleType</a></th>
        <td>
          <a href="https://schema.org/Text">Text</a> or<br/>
-         <a href="https://schema.org/URL">URL</a>
+         <a href="https://schema.org/URL">URL</a> or<br/>
+         <a href="https://schema.org/DefinedTerm">DefinedTerm</a>
        </td>
        <td>
         Indicate the type of sample. 
@@ -446,7 +453,8 @@ version: '0.2-DRAFT'
     <tr>
        <th style="color: #0B794B;">sampleProcess</th>
        <td>
-         <a href="https://schema.org/Text">Text</a>
+         <a href="https://schema.org/Text">Text</a> or<br/>
+         <a href="https://schema.org/URL">URL</a>
        </td>
        <td>
          The processing technique that was applied to the sample, methods used to prepare the samples. 
@@ -540,7 +548,8 @@ version: '0.2-DRAFT'
          <a href="https://schema.org/CreativeWork">CreativeWork</a> or<br/>
          <a href="https://schema.org/ImageObject">ImageObject</a> or<br/>
          <a href="https://schema.org/URL">URL</a> or<br/>
-         <a href="https://schema.org/Text">Text</a>
+         <a href="https://schema.org/Text">Text</a> or<br/>
+         <a href="https://bioschemas.org/types/Sample/0.3-DRAFT">Sample</a>
        </td>
        <td>
         Describe related items including other resources related to the samples.
@@ -553,7 +562,8 @@ version: '0.2-DRAFT'
          <a href="https://schema.org/CreativeWork">CreativeWork</a> or<br/>
          <a href="https://schema.org/ImageObject">ImageObject</a> or<br/>
          <a href="https://schema.org/URL">URL</a> or<br/>
-         <a href="https://schema.org/Text">Text</a>
+         <a href="https://schema.org/Text">Text</a> or<br/>
+         <a href="https://bioschemas.org/types/Sample/0.3-DRAFT">Sample</a>
        </td>
        <td>
         Describe related items including other resources related to the samples.
@@ -566,7 +576,8 @@ version: '0.2-DRAFT'
          <a href="https://schema.org/CreativeWork">CreativeWork</a> or<br/>
          <a href="https://schema.org/ImageObject">ImageObject</a> or<br/>
          <a href="https://schema.org/URL">URL</a> or<br/>
-         <a href="https://schema.org/Text">Text</a>
+         <a href="https://schema.org/Text">Text</a> or<br/>
+         <a href="https://bioschemas.org/types/Sample/0.3-DRAFT">Sample</a>
        </td>
        <td>
         Describe related items including other resources related to the samples.
@@ -587,10 +598,8 @@ version: '0.2-DRAFT'
    <tr>
        <th style="color: #0B794B;">isControl</th>
        <td>
-         <a href="https://schema.org/Boolean">Boolean</a>
-       </td>
-	   <td>
-         <a href="http://schema.org/Enumeration">Enumeration</a>
+         <a href="https://schema.org/Boolean">Boolean</a> or<br/>
+         <a href="https://schema.org/Enumeration">Enumeration</a>
        </td>
        <td>
         Indicates whether the sample is being used as a normal control, may be in combination with another sample.
