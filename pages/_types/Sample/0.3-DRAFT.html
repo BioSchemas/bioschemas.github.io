@@ -1,12 +1,11 @@
 ---
 redirect_from:
-- "devTypes/Sample/specification"
-- "devTypes/Sample/specification/"
+- "/devTypes/Sample/specification"
+- "/devTypes/Sample/specification/"
 - "/devTypes/Sample/"
 - "/Sample"
 - "/types/Sample"
 
-previous_version: '0.1-DRAFT-2018_11_07'
 previous_version: '0.2-DRAFT-2018_11_09'
 previous_release: 
 
@@ -42,7 +41,7 @@ version: '0.3-DRAFT'
         </td>
      </tr>
      <tr id="additionalProperty">
-       <th><a href="http://schema.org/additionalProperty">additionalProperty</th>
+       <th><a href="http://schema.org/additionalProperty">additionalProperty</a></th>
        <td>
          <a href="http://schema.org/PropertyValue">PropertyValue</a>
        </td>
@@ -53,8 +52,8 @@ version: '0.3-DRAFT'
     <tr>
        <th><a>alternateIdentifier</a></th>
        <td>
-         <a href="http://schema.org/Text">Text</a>
-         <a href="https://schema.org/URL">URL</a>
+         <a href="http://schema.org/Text">Text</a> or<br/>
+         <a href="https://schema.org/URL">URL</a> or<br/>
          <a href="http://schema.org/PropertyValue">PropertyValue</a>
        </td>
        <td>
@@ -65,8 +64,8 @@ version: '0.3-DRAFT'
      <tr>
        <th><a href="https://schema.org/keywords">keywords</a></th>
        <td>
-         <a href="http://schema.org/Text">Text</a>
-         <a href="http://schema.org/DefinedTerm">DefinedTerm</a>
+         <a href="http://schema.org/Text">Text</a> or<br/>
+         <a href="http://schema.org/DefinedTerm">DefinedTerm</a> or<br/>
          <a href="http://schema.org/URL">URL</a>
        </td>
        <td>
@@ -198,7 +197,7 @@ version: '0.3-DRAFT'
        <th><a href="https://schema.org/instrument">instrument</a></th>
        <td>
          <a href="https://schema.org/Text">Text</a> or<br/>
-         <a href="https://schema.org/URL">URL</a>
+         <a href="https://schema.org/URL">URL</a> or<br/>
          <a href="https://schema.org/DefinedTerm">DefinedTerm</a>
        </td>
        <td>
@@ -221,8 +220,8 @@ version: '0.3-DRAFT'
     <tr>
        <th><a>environmentalSystem</a></th>
        <td>
-         <a href="https://schema.org/Text">Text</a>
-         <a href="https://schema.org/URL">URL</a>
+         <a href="https://schema.org/Text">Text</a> or<br/>
+         <a href="https://schema.org/URL">URL</a> or<br/>
          <a href="https://schema.org/DefinedTerm">DefinedTerm</a>
         </td>
        <td>
@@ -269,7 +268,7 @@ version: '0.3-DRAFT'
          <a href="https://schema.org/Text">Text</a>
        </td>
        <td>
-         Specify the composition and state of the sample. This can be used to indicate its phsyical state (gas, liquid, solid), degradation status (deteriorated, partially degraded) or passage number. 
+         Specify the composition and state of the sample. This can be used to indicate its physical state (gas, liquid, solid), degradation status (deteriorated, partially degraded) or passage number. 
        </td>
      </tr>
 
@@ -277,7 +276,7 @@ version: '0.3-DRAFT'
        <th><a href="https://schema.org/sampleType">sampleType</a></th>
        <td>
          <a href="https://schema.org/Text">Text</a> or<br/>
-         <a href="https://schema.org/URL">URL</a>
+         <a href="https://schema.org/URL">URL</a> or<br/>
          <a href="https://schema.org/DefinedTerm">DefinedTerm</a>
        </td>
        <td>
@@ -298,8 +297,8 @@ version: '0.3-DRAFT'
     <tr>
        <th><a>sampleProcess</a></th>
        <td>
-         <a href="https://schema.org/Text">Text</a>
-          <a href="https://schema.org/URL">URL</a>
+         <a href="https://schema.org/Text">Text</a> or<br/>
+         <a href="https://schema.org/URL">URL</a>
        </td>
        <td>
          The processing technique that was applied to the sample, methods used to prepare the samples, including SOPs (Standard Operating Procedures)
@@ -342,7 +341,7 @@ version: '0.3-DRAFT'
          <a href="https://schema.org/Text">Text</a>
        </td>
        <td>
-         Sample access statement outlining conditions/requirements need to be fulfilled before access to the sample is granted. 
+         Sample access statement outlining conditions/requirements that need to be fulfilled before access to the sample is granted. 
        </td>
      </tr>
 
@@ -352,7 +351,7 @@ version: '0.3-DRAFT'
          <a href="https://schema.org/Text">Text</a>
        </td>
        <td>
-         Indicate which ethics policies are associated with the sample. 
+         Indicate which ethics policies and/or social considerations are associated with the sample. 
        </td>
      </tr>
 
@@ -393,8 +392,8 @@ version: '0.3-DRAFT'
          <a href="https://schema.org/CreativeWork">CreativeWork</a> or<br/>
          <a href="https://schema.org/ImageObject">ImageObject</a> or<br/>
          <a href="https://schema.org/URL">URL</a> or<br/>
-         <a href="https://schema.org/Text">Text</a>
-         <a href="https://discovery.biothings.io/ns/bioschemastypesdrafts/bioschemastypesdrafts:Sample">bioschemastypesdrafts:Sample</a>
+         <a href="https://schema.org/Text">Text</a> or<br/>
+         <a href="https://bioschemas.org/types/Sample/0.3-DRAFT">Sample</a>
        </td>
        <td>
         Describe related items including other resources related to the samples.
@@ -407,11 +406,11 @@ version: '0.3-DRAFT'
          <a href="https://schema.org/CreativeWork">CreativeWork</a> or<br/>
          <a href="https://schema.org/ImageObject">ImageObject</a> or<br/>
          <a href="https://schema.org/URL">URL</a> or<br/>
-         <a href="https://schema.org/Text">Text</a>
-         <a href="https://discovery.biothings.io/ns/bioschemastypesdrafts/bioschemastypesdrafts:Sample">bioschemastypesdrafts:Sample</a>
+         <a href="https://schema.org/Text">Text</a> or<br/>
+         <a href="https://bioschemas.org/types/Sample/0.3-DRAFT">Sample</a>
        </td>
        <td>
-        Describe related items including other resources related to the samples.For example a subsample of this sample.
+        Describe related items including other resources related to the samples. For example a subsample of this sample.
        </td>
      </tr>         
 
@@ -421,8 +420,8 @@ version: '0.3-DRAFT'
          <a href="https://schema.org/CreativeWork">CreativeWork</a> or<br/>
          <a href="https://schema.org/ImageObject">ImageObject</a> or<br/>
          <a href="https://schema.org/URL">URL</a> or<br/>
-         <a href="https://schema.org/Text">Text</a>
-         <a href="https://discovery.biothings.io/ns/bioschemastypesdrafts/bioschemastypesdrafts:Sample">bioschemastypesdrafts:Sample</a>
+         <a href="https://schema.org/Text">Text</a> or<br/>
+         <a href="https://bioschemas.org/types/Sample/0.3-DRAFT">Sample</a>
        </td>
        <td>
         Describe related items including other resources related to the samples. For example a supersample of this sample.
@@ -443,10 +442,8 @@ version: '0.3-DRAFT'
    <tr>
        <th><a>isControl</a></th>
        <td>
-         <a href="https://schema.org/Boolean">Boolean</a>
-       </td>
-      <td>
-         <a href="http://schema.org/Enumeration">Enumeration</a>
+         <a href="https://schema.org/Boolean">Boolean</a> or<br/>
+         <a href="https://schema.org/Enumeration">Enumeration</a>
        </td>
        <td>
         Indicates whether the sample is being used as a normal control, may be in combination with another sample.
@@ -476,7 +473,7 @@ version: '0.3-DRAFT'
          <a href="http://schema.org/Text">Text</a>
        </td>
        <td>
-         A descripton of the item.
+         A description of the item.
        </td>
      </tr>
      <tr>
@@ -485,7 +482,7 @@ version: '0.3-DRAFT'
          <a href="http://schema.org/Text">Text</a>
        </td>
        <td>
-         A sub property of description. A short description of the item used to disambiguate from other, similar items. Information from other properties (in particular, name) may be necessary for the description to be useful for disambiguation.
+         A subproperty of description. A short description of the item used to disambiguate from other, similar items. Information from other properties (in particular, name) may be necessary for the description to be useful for disambiguation.
        </td>
      </tr>
      <tr>
@@ -557,7 +554,7 @@ version: '0.3-DRAFT'
          <a href="http://schema.org/Event">Event</a>
        </td>
        <td>
-         A CreativeWork or Event about this Thing..<br/>
+         A CreativeWork or Event about this Thing.<br/>
          Inverse property: <a href="http://schema.org/about">about</a>.
        </td>
      </tr>
