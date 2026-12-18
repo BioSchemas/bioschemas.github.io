@@ -139,4 +139,10 @@ TaxonName:
     latest_release: "1.0-RELEASE"
     status: "active"
 
+TrainingMaterial:
+    name: "TrainingMaterial"
+    latest_publication: "0.1-DRAFT"
+    latest_release:
+    status: "active"
+
 ---

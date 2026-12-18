@@ -38,6 +38,11 @@ specifications:
      'TrainingMaterial', 'Course', 'CourseInstance'
     ]
 
+types:
+  [  
+    'TrainingMaterial'
+  ]
+
 
 members:
     - CeliaVanGelder
